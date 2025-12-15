@@ -16,22 +16,22 @@ function App() {
         </div>
 
         {/* Judul Keren */}
-        <h1>Hello, I'm Rizky!</h1>
-        <p>Frontend Developer in The Making</p>
+        <h1>Ya? Windy in here!</h1>
+        <p>Anak ilkom yang gabisa ngoding</p>
 
         {/* Kartu Interaktif */}
         <div className="card">
           <p>Selamat datang</p>
-          <p>Klik tombol di bawah untuk melihat magic number!</p>
+          <p>Klik tombol di bawah untuk melihat seberapa mantap gweh!</p>
           <br />
           <button onClick={() => setCount((count) => count + 1)}>
-            Sudah di-klik {count} kali 🔥
+            Pencet aja {count}🔥
           </button>
         </div>
 
         {/* Footer sesuai request */}
         <div className="footer">
-          Copyright &copy; 2025 Rizky Wahyudi
+          Copyright &copy; 2025 so_ourcandy.s
         </div>
       </div>
     </>
